@@ -1,7 +1,7 @@
 
 # Portfólio Pessoal
 
-Este é meu portfólio pessoal, desenvolvido como atividade da disciplina de HTML5 e CSS3 do curso Técnico em Informática.
+Este é meu portfólio pessoal, desenvolvido como atividade da disciplina de HTML e CSS do curso Técnico em Informática.
 
 A proposta do projeto é apresentar um pouco sobre mim, meus interesses na área de tecnologia e alguns projetos que representam meus estudos e ideias.
 
