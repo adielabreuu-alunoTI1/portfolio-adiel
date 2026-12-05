@@ -24,6 +24,7 @@ O portfólio está dividido em algumas seções:
 Atualmente, estou aprendendo sobre:
 
 - Lógica de programação
+- Planejamento de carreia
 - HTML e CSS
 - Arquitetura e manutenção de computadores
 
