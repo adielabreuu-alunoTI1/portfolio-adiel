@@ -133,11 +133,6 @@ a:focus-visible {
     overflow: hidden;
     border: 7px solid #FFFFFF;
     box-shadow: 0 15px 40px rgba(37, 75, 150, 0.15);
-    transition: transform 0.3s ease;
-}
-
-.inicio-destaque-imagem:hover {
-    transform: scale(1.04);
 }
 
 .inicio-destaque-imagem img {
@@ -160,6 +155,11 @@ a:focus-visible {
     font-size: 13px;
     margin-top: 5px;
     font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.link-instagram:hover {
+    color: #244FBA;
 }
 
 /* TÍTULOS DAS SEÇÕES */
@@ -284,7 +284,6 @@ a:focus-visible {
     );
 }
 
-/* BLACK CLOVER */
 .projeto-black-clover {
     background-image: linear-gradient(
         135deg,
@@ -453,4 +452,5 @@ a:focus-visible {
     .rodape {
         padding: 25px 7%;
     }
+
 }
