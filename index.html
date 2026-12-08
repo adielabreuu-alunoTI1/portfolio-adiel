@@ -9,6 +9,11 @@
 
     <title>Adiel | Portfólio Pessoal</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="./style.css">
 </head>
 
@@ -16,101 +21,111 @@
 
     <!-- CABEÇALHO -->
     <header class="cabecalho">
-
-        <a href="#inicio" class="logo">ADIEL<span>.</span></a>
-
         <nav class="menu">
+            <a href="#inicio">Início</a>
             <a href="#sobre">Sobre</a>
             <a href="#projetos">Projetos</a>
             <a href="#contato">Contato</a>
         </nav>
-
     </header>
 
     <main>
 
-        <!-- SEÇÃO INICIAL -->
+        <!-- INÍCIO -->
         <section class="inicio" id="inicio">
 
             <div class="inicio-conteudo">
 
-                <p class="subtitulo">
-                    PORTFÓLIO PESSOAL · 2026
-                </p>
+                <p class="subtitulo">PORTFÓLIO PESSOAL · 2026</p>
 
                 <h1>
-                    Olá, eu sou<br>
-                    <span>Adiel dos Santos Abreu.</span>
+                    Olá, eu sou <span>Adiel dos Santos Abreu.</span>
                 </h1>
 
-                <p class="descricao">
-                    Estudante do curso Técnico em Informática,
-                    interessado em tecnologia, criatividade
-                    e desenvolvimento de soluções digitais.
+                <p class="descricao-inicio">
+                    Estudante do curso Técnico em Informática, interessado
+                    em tecnologia, criatividade e desenvolvimento de
+                    soluções digitais.
                 </p>
 
-                <a href="#sobre" class="botao">
+                <a href="#projetos" class="botao">
                     Conheça meu trabalho →
                 </a>
 
             </div>
 
-            <div class="inicio-destaque">
+            <div class="inicio-lateral">
 
-                <div class="inicio-destaque-imagem">
-                    <img src="img/adiel_abreu.jpg" alt="Foto de perfil de Adiel dos Santos Abreu">
-                </div>
+                <a href="https://www.instagram.com/adielabreuu._/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="inicio-destaque-imagem"
+                   aria-label="Visitar meu Instagram"
+                   title="Visite meu Instagram">
 
-                <p>ADIEL ABREU - TÉCNICO EM INFORMÁTICA</p>
+                    <img src="./img/adiel_abreu.jpg"
+                         alt="Foto de perfil de Adiel dos Santos Abreu">
+
+                </a>
+
+                <p class="legenda-foto">
+                    ADIEL ABREU · TÉCNICO EM INFORMÁTICA
+                </p>
+
+                <a href="https://www.instagram.com/adielabreuu._/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="link-instagram">
+                    @adielabreuu._
+                </a>
 
             </div>
 
         </section>
 
-        <!-- SOBRE MIM -->
-        <section class="sobre secao" id="sobre">
+        <!-- SOBRE -->
+        <section class="sobre" id="sobre">
 
             <div class="titulo-secao">
-
-                <p class="numero">01 / SOBRE MIM</p>
-
-                <h2>
-                    Conhecimento<br>
-                    em construção.
-                </h2>
-
+                <p class="subtitulo">CONHEÇA UM POUCO SOBRE MIM</p>
+                <h2>Sobre mim</h2>
             </div>
 
-            <div class="sobre-texto">
+            <div class="sobre-conteudo">
 
-                <p>
-                    Meu nome é Adiel dos Santos Abreu e sou
-                    estudante do curso Técnico em Informática,
-                    ofertado na EEEP Professor Antônio Valmir da Silva.
-                    Tenho interesse em tecnologia, criatividade
-                    e no desenvolvimento de soluções digitais.
-                    Gosto de conhecer novas ferramentas e
-                    entender como a tecnologia funciona.
-                </p>
+                <div class="texto-sobre">
 
-                <p>
-                    Atualmente, estou estudando lógica de
-                    programação, planejamento de carreira,
-                    HTML e CSS, além de Arquitetura e Manutenção
-                    de Computadores.
-                    Estou construindo meus conhecimentos na
-                    área de informática e buscando desenvolver
-                    minhas habilidades por meio de atividades
-                    práticas e novos projetos.
-                </p>
+                    <p>
+                        Meu nome é Adiel dos Santos Abreu e sou estudante
+                        do curso Técnico em Informática integrado ao Ensino Médio
+                        na EEEP Professor Antônio Valmir da Silva.
+                    </p>
+
+                    <p>
+                        Tenho interesse em tecnologia, criatividade e
+                        desenvolvimento de soluções digitais. Busco
+                        ampliar meus conhecimentos e colocar em prática
+                        o que aprendo durante minha formação.
+                    </p>
+
+                    <p>
+                        Atualmente, estudo lógica de programação,
+                        planejamento de carreira, HTML, CSS e
+                        Arquitetura e Manutenção de Computadores.
+                    </p>
+
+                </div>
 
                 <div class="habilidades">
 
-                    <span>LÓGICA DE PROGRAMAÇÃO</span>
-                    <span>PLANEJAMENTO DE CARREIRA</span>
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>ARQUITETURA E MANUTENÇÃO DE COMPUTADORES</span>
+                    <h3>Conhecimentos trabalhados no 1º ano:</h3>
+
+                    <div class="lista-habilidades">
+                        <span>LÓGICA DE PROGRAMAÇÃO</span>
+                        <span>PLANEJAMENTO DE CARREIRA</span>
+                        <span>HTML & CSS</span>
+                        <span>ARQUITETURA E MANUTENÇÃO DE COMPUTADORES</span>
+                    </div>
 
                 </div>
 
@@ -119,62 +134,43 @@
         </section>
 
         <!-- PROJETOS -->
-        <section class="projetos secao" id="projetos">
+        <section class="projetos" id="projetos">
 
-            <div class="titulo-projetos">
-
-                <div>
-
-                    <p class="numero">02 / MEUS PROJETOS</p>
-
-                    <h2>
-                        Ideias que viram<br>
-                        projetos.
-                    </h2>
-
-                </div>
-
-                <p class="texto-apoio">
-                    Projetos conceituais que representam
-                    meus interesses e meu aprendizado
-                    na área de informática.
+            <div class="titulo-secao">
+                <p class="subtitulo">MEUS TRABALHOS</p>
+                <h2>Projetos</h2>
+                <p class="descricao-secao">
+                    Alguns projetos desenvolvidos durante minha jornada
+                    de aprendizado em desenvolvimento web.
                 </p>
-
             </div>
 
-            <div class="lista-projetos">
+            <div class="grade-projetos">
 
                 <!-- PROJETO 01 -->
                 <article class="cartao">
 
                     <div class="imagem-projeto projeto-azul">
-
                         <span>01</span>
-
-                        <strong>WEB DESIGN</strong>
-
+                        <strong>CREATIVE PORTFOLIO</strong>
                     </div>
 
                     <div class="informacoes-projeto">
 
-                        <p class="categoria">
-                            DESENVOLVIMENTO WEB
-                        </p>
+                        <p class="categoria">DESENVOLVIMENTO WEB</p>
 
                         <h3>Creative Portfolio</h3>
 
                         <p>
-                            Proposta de um site pessoal para
-                            apresentar informações, habilidades
-                            e projetos de forma organizada,
-                            moderna e acessível.
+                            Desenvolvimento de um portfólio pessoal
+                            utilizando HTML e CSS, com o objetivo de
+                            apresentar informações, conhecimentos e
+                            projetos de forma organizada.
                         </p>
 
                         <div class="tecnologias">
-
                             <span>HTML</span>
                             <span>CSS</span>
-
                         </div>
 
                     </div>
@@ -184,35 +180,28 @@
                 <!-- PROJETO 02 -->
                 <article class="cartao">
 
-                    <div class="imagem-projeto projeto-roxo">
-
+                    <div class="imagem-projeto projeto-black-clover">
                         <span>02</span>
-
-                        <strong>ORGANIZAÇÃO DIGITAL</strong>
-
+                        <strong>BLACK CLOVER</strong>
                     </div>
 
                     <div class="informacoes-projeto">
 
-                        <p class="categoria">
-                            LÓGICA DE PROGRAMAÇÃO
-                        </p>
+                        <p class="categoria">DESENVOLVIMENTO WEB</p>
 
-                        <h3>Organiza Fácil</h3>
+                        <h3>Black Clover</h3>
 
                         <p>
-                            Ideia de um sistema simples para
-                            organizar tarefas, registrar atividades
-                            e acompanhar compromissos do dia a dia,
-                            utilizando conceitos de lógica
-                            de programação.
+                            Site desenvolvido com o tema do anime
+                            Black Clover, apresentando seu universo,
+                            personagens e elementos da história por
+                            meio de uma identidade visual inspirada
+                            na obra.
                         </p>
 
                         <div class="tecnologias">
-
-                            <span>LÓGICA</span>
-                            <span>PLANEJAMENTO</span>
-
+                            <span>HTML</span>
+                            <span>CSS</span>
                         </div>
 
                     </div>
@@ -221,37 +210,30 @@
 
             </div>
 
-            <p class="observacao">
-                * Projetos conceituais criados para representar
-                ideias e conhecimentos em desenvolvimento.
-            </p>
-
         </section>
 
         <!-- CONTATO -->
-        <section class="contato secao" id="contato">
+        <section class="contato" id="contato">
 
-            <p class="numero">03 / CONTATO</p>
+            <div class="contato-conteudo">
 
-            <h2>
-                O próximo projeto<br>
-                começa com uma ideia.
-            </h2>
+                <p class="subtitulo">VAMOS CONVERSAR?</p>
 
-            <p>
-                Estou em constante aprendizado,
-                explorando novas possibilidades
-                no mundo da tecnologia.
-            </p>
+                <h2>Entre em contato</h2>
 
-            <a
-                href="https://github.com/adielabreuu-alunoTI1"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="botao"
-            >
-                    Meu GitHub
-            </a>
+                <p>
+                    Conheça meus projetos, acompanhe meu aprendizado
+                    e confira meus trabalhos no GitHub.
+                </p>
+
+                <a href="https://github.com/adielabreuu-alunoTI1"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="botao botao-contato">
+                    Visite meu GitHub ↗
+                </a>
+
+            </div>
 
         </section>
 
@@ -259,10 +241,6 @@
 
     <!-- RODAPÉ -->
     <footer class="rodape">
-
-        <a href="#inicio" class="logo">
-            ADIEL<span>.</span>
-        </a>
 
         <p>
             Desenvolvido por Adiel dos Santos Abreu.
@@ -274,5 +252,4 @@
     </footer>
 
 </body>
-
 </html>
